@@ -1,5 +1,5 @@
 # MyChessAnalyzer
-![img.png](img.png)
+
 A desktop chess application written in **Java Swing**. Play a game against a bot or against yourself while the **Stockfish** engine evaluates the position and every move in real time.
 
 The project was created as coursework for an Object-Oriented Programming course.
