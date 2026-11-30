@@ -15,7 +15,6 @@ import java.util.concurrent.TimeUnit;
  */
 public class Main {
     private static final Path ENGINE_PATH = Path.of("stockfish", "stockfish.exe");
-    private static int BOT_ELO = 1500;
 
     public static void main(String[] args) {
         //==================================================
